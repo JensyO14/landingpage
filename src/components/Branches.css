@@ -1,0 +1,137 @@
+.branches {
+  background: white;
+}
+
+.branches__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.branches__card {
+  background: var(--bg-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: var(--transition);
+}
+
+.branches__card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.branches__header {
+  background: linear-gradient(135deg, var(--secondary), var(--bg-dark));
+  padding: 20px 24px;
+}
+
+.branches__badge {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.branches__name {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: white;
+  margin-top: 4px;
+}
+
+.branches__body {
+  padding: 24px;
+}
+
+.branches__map {
+  margin-bottom: 20px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.branches__details {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.branches__detail {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.branches__detail-icon {
+  font-size: 1.25rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.branches__detail strong {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.branches__detail p {
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.branches__detail a {
+  color: var(--primary);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.branches__detail a:hover {
+  color: var(--primary-dark);
+}
+
+.branches__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.branches__btn {
+  flex: 1;
+  min-width: 120px;
+  text-align: center;
+}
+
+.btn-outline-dark {
+  background: transparent;
+  color: var(--secondary);
+  border: 2px solid var(--secondary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: var(--radius-full);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  text-decoration: none;
+  line-height: 1;
+}
+
+.btn-outline-dark:hover {
+  background: var(--secondary);
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .branches__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

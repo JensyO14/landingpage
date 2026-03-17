@@ -1,0 +1,120 @@
+.footer {
+  background: var(--bg-light);
+  color: var(--text-muted);
+  padding: 60px 0 0;
+}
+
+.footer__top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.footer__logo {
+  margin-bottom: 12px;
+}
+
+.footer__logo-img {
+  height: 120px; /* Aumentado drásticamente */
+  width: auto;
+  object-fit: contain;
+  /* Glow removido porque ahora está sobre fondo claro */
+  transform: scale(1.1);
+  transform-origin: left center;
+}
+
+.footer__tagline {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.footer__links h4,
+.footer__contact h4 {
+  color: var(--secondary);
+  font-size: 0.9rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer__links a {
+  display: block;
+}
+
+.footer__contact a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.footer__links a,
+.footer__contact a {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text);
+  padding: 5px 0;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.footer__links a:hover,
+.footer__contact a:hover {
+  color: var(--primary);
+  padding-left: 4px;
+}
+
+.footer__bottom {
+  padding: 24px 0 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.footer__bottom-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer__bottom p {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.footer__owner {
+  font-size: 0.75rem;
+}
+
+.footer__developer {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.footer__developer a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+.footer__developer a:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+@media (min-width: 768px) {
+  .footer__top {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  .footer__bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+}
